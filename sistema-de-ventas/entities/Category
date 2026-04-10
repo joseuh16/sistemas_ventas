@@ -1,0 +1,21 @@
+{
+  "name": "Category",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nombre de la categor\u00eda"
+    },
+    "description": {
+      "type": "string",
+      "description": "Descripci\u00f3n de la categor\u00eda"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Icono de la categor\u00eda"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

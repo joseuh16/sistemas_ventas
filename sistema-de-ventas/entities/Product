@@ -1,0 +1,58 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nombre del producto"
+    },
+    "category": {
+      "type": "string",
+      "description": "Categor\u00eda del producto"
+    },
+    "purchase_price": {
+      "type": "number",
+      "description": "Precio de compra"
+    },
+    "sale_price": {
+      "type": "number",
+      "description": "Precio de venta"
+    },
+    "barcode": {
+      "type": "string",
+      "description": "C\u00f3digo de barras"
+    },
+    "stock": {
+      "type": "number",
+      "description": "Stock disponible",
+      "default": 0
+    },
+    "min_stock": {
+      "type": "number",
+      "description": "Stock m\u00ednimo para alertas",
+      "default": 10
+    },
+    "supplier": {
+      "type": "string",
+      "description": "Proveedor"
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Fecha de caducidad"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "URL de imagen del producto"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Producto activo"
+    }
+  },
+  "required": [
+    "name",
+    "sale_price"
+  ]
+}

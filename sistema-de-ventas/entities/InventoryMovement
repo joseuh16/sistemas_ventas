@@ -1,0 +1,49 @@
+{
+  "name": "InventoryMovement",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "ID del producto"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "Nombre del producto"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "entrada",
+        "salida",
+        "ajuste",
+        "venta"
+      ],
+      "description": "Tipo de movimiento"
+    },
+    "quantity": {
+      "type": "number",
+      "description": "Cantidad"
+    },
+    "previous_stock": {
+      "type": "number",
+      "description": "Stock anterior"
+    },
+    "new_stock": {
+      "type": "number",
+      "description": "Stock nuevo"
+    },
+    "reason": {
+      "type": "string",
+      "description": "Raz\u00f3n del movimiento"
+    },
+    "reference": {
+      "type": "string",
+      "description": "Referencia (n\u00famero de venta, etc.)"
+    }
+  },
+  "required": [
+    "product_id",
+    "type",
+    "quantity"
+  ]
+}

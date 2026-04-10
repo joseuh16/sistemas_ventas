@@ -1,0 +1,8 @@
+vendor/ 
+node_modules/ 
+.env 
+.env.* 
+storage/logs/*.log 
+bootstrap/cache/ 
+.idea/ 
+.vscode/ 

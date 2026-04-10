@@ -1,0 +1,29 @@
+{
+  "name": "Supplier",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nombre del proveedor"
+    },
+    "contact_name": {
+      "type": "string",
+      "description": "Nombre del contacto"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Tel\u00e9fono"
+    },
+    "email": {
+      "type": "string",
+      "description": "Correo electr\u00f3nico"
+    },
+    "address": {
+      "type": "string",
+      "description": "Direcci\u00f3n"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
